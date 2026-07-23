@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy | Welcome</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      .hero-landing {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+        color: white;
+      }
+
+      .landing-card {
+        max-width: 780px;
+        width: 100%;
+        padding: 48px;
+        border-radius: 24px;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(14px);
+        box-shadow: 0 30px 80px rgba(15, 23, 42, 0.28);
+      }
+
+      .landing-card h1 {
+        margin: 0 0 16px;
+        font-size: clamp(2.75rem, 4vw, 4.5rem);
+        line-height: 1.02;
+      }
+
+      .landing-card p {
+        margin: 0 0 28px;
+        font-size: 18px;
+        color: rgba(255, 255, 255, 0.85);
+        max-width: 680px;
+      }
+
+      .landing-card .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      .primary-button,
+      .secondary-button {
+        border: none;
+        border-radius: 999px;
+        padding: 14px 24px;
+        font-size: 15px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      .primary-button {
+        background: #ff9900;
+        color: #111827;
+      }
+
+      .secondary-button {
+        background: rgba(255, 255, 255, 0.12);
+        color: white;
+      }
+    </style>
+</head>
+<body>
+  <section class="hero-landing">
+    <div class="landing-card">
+      <h1>Welcome to ShopEasy</h1>
+      <p>Discover the modern shopping experience with curated deals, fast delivery and a clean interface built for everyday browsing.</p>
+      <div class="hero-actions">
+        <a class="primary-button" href="home.html">Start Shopping</a>
+        <a class="secondary-button" href="home1.html">Explore Catalog</a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
